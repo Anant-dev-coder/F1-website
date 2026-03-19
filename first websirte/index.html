@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>F1 Cars</title>
+        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            html {
+                width: 100%;
+            }
+
+            body {
+                position: relative;
+                min-height: 100vh;
+                overflow-y: auto;
+            }
+
+            video {
+                position: relative;
+                width: 100%;
+                height: auto;
+                object-fit: contain;
+                z-index: -1;
+                filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.5));
+            }
+
+            .content {
+                position: relative;
+                z-index: 1;
+                background: linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(255, 0, 0, 0.6));
+                padding: 20px;
+                color: rgb(0, 0, 0);
+                box-shadow: inset 0 -20px 40px rgba(0, 0, 0, 0.3);
+            }
+
+            h1 {
+                margin-bottom: 10px;
+            }
+
+            p {
+                margin-bottom: 15px;
+            }
+
+            ul {
+                margin-left: 20px;
+            }
+
+            li {
+                margin-bottom: 8px;
+            }
+
+            @keyframes fadeInUp {
+                from {
+                    opacity: 0;
+                    transform: translateY(30px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+            @keyframes slideIn {
+                from {
+                    opacity: 0;
+                    transform: scaleY(0.9);
+                }
+                to {
+                    opacity: 1;
+                    transform: scaleY(1);
+                }
+            }
+
+            @keyframes glow {
+                0%, 100% {
+                    box-shadow: inset 0 -20px 40px rgba(0, 0, 0, 0.3), 0 0 10px rgba(255, 100, 0, 0.5);
+                }
+                50% {
+                    box-shadow: inset 0 -20px 40px rgba(0, 0, 0, 0.3), 0 0 30px rgba(255, 100, 0, 0.8);
+                }
+            }
+
+            @keyframes float {
+                0%, 100% {
+                    transform: translateY(0px);
+                }
+                50% {
+                    transform: translateY(-10px);
+                }
+            }
+
+            @keyframes pulse {
+                0%, 100% {
+                    opacity: 1;
+                    transform: scale(1);
+                }
+                50% {
+                    opacity: 0.9;
+                    transform: scale(1.02);
+                }
+            }
+
+            @keyframes shimmer {
+                0% {
+                    background-position: -1000px 0;
+                }
+                100% {
+                    background-position: 1000px 0;
+                }
+            }
+
+            @keyframes rotate360 {
+                0% {
+                    transform: rotateY(0deg);
+                }
+                100% {
+                    transform: rotateY(360deg);
+                }
+            }
+
+            @keyframes bounce {
+                0%, 100% {
+                    transform: translateY(0);
+                }
+                50% {
+                    transform: translateY(-20px);
+                }
+            }
+
+            .animate-fade {
+                animation: fadeInUp 0.8s ease-out forwards;
+            }
+
+            .animate-slide {
+                animation: slideIn 0.8s ease-out forwards;
+            }
+
+            .animate-glow {
+                animation: glow 2s ease-in-out infinite;
+            }
+
+            .animate-float {
+                animation: float 3s ease-in-out infinite;
+            }
+
+            .animate-pulse {
+                animation: pulse 2s ease-in-out infinite;
+            }
+
+            .animate-bounce {
+                animation: bounce 1.5s ease-in-out infinite;
+            }
+
+            video {
+                animation: slideIn 1s ease-out forwards;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="content">
+            <p style="font-family: 'Bebas Neue', sans-serif; font-size: 128px; font-weight: bold; text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5); text-align: center;">
+Ferrari SF26
+            </p>   
+        </div>
+        <video loop autoplay muted>
+            <source src="MacBook-Pro-14-1-Cinematic.mp4" type="video/mp4">
+        </video>
+        <div style="position: relative; z-index: 1; padding: 30px; background: rgba(0, 0, 0, 0.7); color: white; margin: 0; text-align: center;">
+            <p style="font-family: 'Trebuchet MS', sans-serif; font-size: 18px; line-height: 1.6; margin: 0;">
+                The Ferrari SF26 is one of the most iconic F1 cars, combining cutting-edge technology with stunning design. It dominated the racing world with its exceptional performance and reliability.
+            </p>
+        </div>
+        <div style="position: relative; z-index: 1; padding: 20px; background: linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(255, 123, 0, 0.8)); color: rgb(0, 0, 0); margin: 0;">
+            <p style="font-family: 'Bebas Neue', sans-serif; font-size: 128px; font-weight: bold; text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5); text-align: center; margin: 0;">
+MCL40
+            </p>
+        </div>
+        <video loop autoplay muted style="position: relative; z-index: 1;">
+            <source src="MacBook-Pro-14-1-Cinematic (1).mp4" type="video/mp4">
+        </video>
+        <div style="position: relative; z-index: 1; padding: 30px; background: linear-gradient(135deg, rgba(255, 200, 100, 0.8), rgba(255, 140, 60, 0.8)); color: rgb(0, 0, 0); margin: 0; text-align: center;">
+            <p style="font-family: 'Trebuchet MS', sans-serif; font-size: 18px; line-height: 1.6; margin: 0;">
+                The McLaren MCL40 represents the pinnacle of modern engineering and performance. With innovative aerodynamics and powerful hybrid technology, it delivers extraordinary speed and agility on every track.
+            </p>
+        </div>
+
+        <script>
+            // Fade in animations on scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -100px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-fade');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all content divs and apply animations
+            document.querySelectorAll('div[style*="gradient"]').forEach((element, index) => {
+                element.classList.add('animate-fade');
+                element.classList.add('animate-glow');
+                element.classList.add('animate-float');
+            });
+
+            // Add hover effect to text with bounce
+            document.querySelectorAll('p').forEach(p => {
+                p.addEventListener('mouseenter', () => {
+                    p.style.transform = 'scale(1.1) rotate(1deg)';
+                    p.style.transition = 'transform 0.3s ease';
+                    p.classList.add('animate-bounce');
+                });
+                p.addEventListener('mouseleave', () => {
+                    p.style.transform = 'scale(1) rotate(0deg)';
+                    p.classList.remove('animate-bounce');
+                });
+            });
+
+            // Add scroll-based video opacity effect
+            window.addEventListener('scroll', () => {
+                const videos = document.querySelectorAll('video');
+                videos.forEach(video => {
+                    const rect = video.getBoundingClientRect();
+                    const opacity = Math.max(0.3, 1 - Math.abs(rect.top) / window.innerHeight);
+                    video.style.opacity = opacity;
+                });
+            });
+
+            // Add pulsing animation to content boxes on hover
+            document.querySelectorAll('div[style*="gradient"]').forEach(div => {
+                div.addEventListener('mouseenter', () => {
+                    div.classList.add('animate-pulse');
+                });
+                div.addEventListener('mouseleave', () => {
+                    div.classList.remove('animate-pulse');
+                });
+            });
+
+            // Apply initial animations to videos
+            document.querySelectorAll('video').forEach((video, index) => {
+                video.style.animationDelay = `${index * 0.2}s`;
+                video.classList.add('animate-float');
+                video.classList.add('animate-pulse');
+            });
+
+            // Particle effect on click
+            document.addEventListener('click', (e) => {
+                const x = e.clientX;
+                const y = e.clientY;
+                
+                for (let i = 0; i < 5; i++) {
+                    const particle = document.createElement('div');
+                    particle.style.position = 'fixed';
+                    particle.style.left = x + 'px';
+                    particle.style.top = y + 'px';
+                    particle.style.width = '10px';
+                    particle.style.height = '10px';
+                    particle.style.backgroundColor = ['#FF6B00', '#FF0000', '#FFFFFF'][Math.floor(Math.random() * 3)];
+                    particle.style.borderRadius = '50%';
+                    particle.style.pointerEvents = 'none';
+                    particle.style.opacity = '1';
+                    particle.style.zIndex = '9999';
+                    particle.style.animation = `fadeInUp 1s ease-out forwards`;
+                    particle.style.transform = `translate(${(Math.random() - 0.5) * 100}px, ${(Math.random() - 0.5) * 100}px)`;
+                    
+                    document.body.appendChild(particle);
+                    
+                    setTimeout(() => {
+                        particle.remove();
+                    }, 1000);
+                }
+            });
+        </script>
+    </body>
+</html>
